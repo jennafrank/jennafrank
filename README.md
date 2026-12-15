@@ -74,6 +74,16 @@ The advisory-only SOC I built and run on the Log(N) Pacific cyber range, where b
 
 <sub>Hypothesis-driven hunts in Microsoft Sentinel, reconstructed from raw telemetry, each with KQL detections.</sub>
 
+<a href="https://github.com/jennafrank/ironspine-supply-chain-ir">
+    <img src="ironspine-card.svg" width="800" alt="IRONSPINE: PyPI supply chain compromise">
+</a>
+
+![Microsoft Sentinel](https://img.shields.io/badge/Microsoft_Sentinel-e3a33b?style=flat-square&labelColor=0d1117) ![KQL](https://img.shields.io/badge/KQL-e3a33b?style=flat-square&labelColor=0d1117) ![MITRE ATT&CK](https://img.shields.io/badge/MITRE_ATT%26CK-e3a33b?style=flat-square&labelColor=0d1117) ![Incident Response](https://img.shields.io/badge/Incident_Response-e3a33b?style=flat-square&labelColor=0d1117)
+
+Placed 3rd on the Log(N) Pacific cyber range. A backdoored PyPI release of litellm rode the company's own CI/CD pipeline from install to production in 11 minutes, read credentials on two servers, and was used to query customer data. I tied the attacker's database session to the backdoor by source port across two log sources, kept "accessed" and "exfiltrated" apart, and shipped six KQL detections as Sentinel rules with an ARM template to deploy them.
+
+**[View Report →](https://github.com/jennafrank/ironspine-supply-chain-ir) | [Detections →](https://github.com/jennafrank/ironspine-supply-chain-ir/tree/main/detections)**
+
 ### <img src="hartwell-card.svg" alt="Hunt 29: The Hartwell Breach" width="800"/>
 
 [![Microsoft Sentinel](https://img.shields.io/badge/Microsoft_Sentinel-FF2E88?style=flat-square&labelColor=0d1117)](https://github.com/jennafrank/hartwell-webshell-threat-hunt)
