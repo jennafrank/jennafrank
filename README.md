@@ -70,6 +70,23 @@ The advisory-only SOC I built and run on the Log(N) Pacific cyber range, where b
 
 ---
 
+## ⚙️ Security Automation
+
+<sub>Playbooks that do the repetitive work and leave the decision to the analyst.</sub>
+
+### <a href="https://github.com/jennafrank/sentinel-automation-playbooks"><img src="sentinel-automation-card.svg" alt="Sentinel Automation — Azure Logic Apps and Sentinel playbooks" width="800"/></a>
+
+[![Microsoft Sentinel](https://img.shields.io/badge/Microsoft_Sentinel-FF1493?style=flat-square&logo=microsoftazure&logoColor=white&labelColor=0d1117)](https://github.com/jennafrank/sentinel-automation-playbooks)
+[![Azure Logic Apps](https://img.shields.io/badge/Azure_Logic_Apps-FF1493?style=flat-square&logo=microsoftazure&logoColor=white&labelColor=0d1117)](https://github.com/jennafrank/sentinel-automation-playbooks)
+[![KQL](https://img.shields.io/badge/KQL-FF1493?style=flat-square&labelColor=0d1117)](https://github.com/jennafrank/sentinel-automation-playbooks)
+[![SOAR](https://img.shields.io/badge/SOAR-FF1493?style=flat-square&labelColor=0d1117)](https://github.com/jennafrank/sentinel-automation-playbooks)
+
+Two Microsoft Sentinel playbooks built with Azure Logic Apps. Sentinel to Jira turns an incident into a ready-to-work case, with its credential pulled from Key Vault. Incident Lookback checks 90 days of history for the same account, host or IP, then comments a recommendation for the analyst. It never closes an incident, and one past true positive outweighs any number of false positives. Tested in a lab on sample incidents, with the known limits documented.
+
+**[View Project →](https://github.com/jennafrank/sentinel-automation-playbooks)**
+
+---
+
 ## 🎯 Threat Hunting
 
 <sub>Hypothesis-driven hunts in Microsoft Sentinel, reconstructed from raw telemetry, each with KQL detections.</sub>
