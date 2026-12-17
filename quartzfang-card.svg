@@ -3,6 +3,9 @@
     <linearGradient id="qf-bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#121a06"/><stop offset="1" stop-color="#0a0d12"/>
     </linearGradient>
+    <linearGradient id="qf-shard" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e8ff9e"/><stop offset="1" stop-color="#8fc21a"/>
+    </linearGradient>
     <filter id="qf-glow" x="-20%" y="-50%" width="140%" height="200%">
       <feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
@@ -13,19 +16,16 @@
   <rect x="0.5" y="0.5" width="799" height="189" rx="8" fill="url(#qf-bg)" stroke="#B8F53A" stroke-opacity="0.35"/>
   <rect x="1" y="1" width="798" height="188" rx="8" fill="url(#qf-grid)"/>
 
-  <g fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.85">
-    <rect x="34" y="50" width="34" height="22" rx="3" stroke="#B8F53A" stroke-width="1.2"/>
-    <text x="51" y="65" font-family="ui-monospace,Menlo,monospace" font-size="8" fill="#B8F53A" text-anchor="middle" stroke="none">GET</text>
-    <line x1="51" y1="72" x2="51" y2="84" stroke="#B8F53A" stroke-width="1" stroke-opacity="0.6"/>
-    <polygon points="51,87 48.6,82 53.4,82" fill="#B8F53A" stroke="none"/>
-    <rect x="34" y="89" width="34" height="22" rx="3" stroke="#C6F432" stroke-width="1.2"/>
-    <text x="51" y="104" font-family="ui-monospace,Menlo,monospace" font-size="8" fill="#C6F432" text-anchor="middle" stroke="none">6379</text>
-    <line x1="68" y1="100" x2="84" y2="100" stroke="#C6F432" stroke-width="1" stroke-opacity="0.6"/>
-    <polygon points="87,100 82,97.6 82,102.4" fill="#C6F432" stroke="none"/>
-    <rect x="88" y="89" width="30" height="22" rx="3" stroke="#E5E7EB" stroke-width="1.2"/>
-    <text x="103" y="104" font-family="ui-monospace,Menlo,monospace" font-size="8" fill="#E5E7EB" text-anchor="middle" stroke="none">root</text>
+  <!-- Quartz shards, restored from the original card and scaled up -->
+  <g transform="translate(30,30) scale(1.35)" fill="none" stroke-width="1.4">
+    <path d="M30 0 L44 18 L38 70 L30 78 L22 70 L16 18 Z" stroke="url(#qf-shard)" fill="#b8f53a" fill-opacity="0.14"/>
+    <path d="M30 0 L30 78 M16 18 L44 18 M22 70 L38 70" stroke="#D6FA8C" stroke-opacity="0.55"/>
+    <path d="M58 30 L66 42 L62 66 L58 70 L54 66 L50 42 Z" stroke="#B8F53A" stroke-opacity="0.85" fill="#b8f53a" fill-opacity="0.07"/>
+    <path d="M6 34 L12 44 L9 62 L6 64 L3 62 L0 44 Z" stroke="#B8F53A" stroke-opacity="0.65" fill="#b8f53a" fill-opacity="0.05"/>
   </g>
-  <text x="74" y="134" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="9" fill="#D6FA8C" text-anchor="middle" letter-spacing="0.5">SSRF → ROOT</text>
+  <line x1="24" y1="152" x2="140" y2="152" stroke="#B8F53A" stroke-opacity="0.3"/>
+  <text x="82" y="166" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="9" fill="#D6FA8C" text-anchor="middle" letter-spacing="1">SSRF → ROOT</text>
+
   <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="middle">
     <text x="400" y="78" font-size="34" font-weight="700" fill="#B8F53A" letter-spacing="9" filter="url(#qf-glow)">QUARTZFANG</text>
     <text x="400" y="104" font-size="12" fill="#c9d1d9" letter-spacing="2">SSRF to Root · Portal Takeover · Incident Response</text>

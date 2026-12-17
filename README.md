@@ -57,7 +57,7 @@ Reconstructed a full Akira ransomware intrusion across three Windows hosts from 
 
 ---
 
-### <a href="https://github.com/jennafrank/cyber-range-soc"><img src="banner-pacific-watch.svg" alt="Pacific Watch — Security Operations Centre" width="800"/></a>
+### <a href="https://github.com/jennafrank/cyber-range-soc"><img src="banner-pacific-watch.svg" alt="Pacific Watch — Security Operations Center" width="800"/></a>
 
 [![Microsoft Sentinel](https://img.shields.io/badge/Microsoft_Sentinel-4A8DB7?style=flat-square&labelColor=0d1117)](https://github.com/jennafrank/cyber-range-soc)
 [![KQL](https://img.shields.io/badge/KQL-4A8DB7?style=flat-square&labelColor=0d1117)](https://github.com/jennafrank/cyber-range-soc)

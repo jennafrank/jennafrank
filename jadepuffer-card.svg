@@ -28,7 +28,7 @@
   <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="middle">
     <text x="400" y="78" font-size="34" font-weight="700" fill="#2FBF8F" letter-spacing="9" filter="url(#jp-glow)">JADEPUFFER</text>
     <text x="400" y="104" font-size="12" fill="#c9d1d9" letter-spacing="2">Agentic Ransomware · Threat Hunt</text>
-    <text x="400" y="132" font-size="10" fill="#8b949e" letter-spacing="1">17 min · 4 hosts · 0 humans · 7 hunt queries · 4 behavioural signals</text>
+    <text x="400" y="132" font-size="10" fill="#8b949e" letter-spacing="1">17 min · 4 hosts · 0 humans · 7 hunt queries · 4 behavioral signals</text>
   </g>
 
   <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" text-anchor="end" fill-opacity="0.95">

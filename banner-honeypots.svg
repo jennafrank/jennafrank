@@ -6,6 +6,9 @@
     <filter id="hp-glow" x="-20%" y="-50%" width="140%" height="200%">
       <feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
+    <filter id="hp-trap" x="-150%" y="-150%" width="400%" height="400%">
+      <feGaussianBlur stdDeviation="2.6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
     <pattern id="hp-grid" width="20" height="20" patternUnits="userSpaceOnUse">
       <path d="M20 0H0V20" fill="none" stroke="#F0883E" stroke-opacity="0.05" stroke-width="1"/>
     </pattern>
@@ -13,17 +16,45 @@
   <rect x="0.5" y="0.5" width="799" height="189" rx="8" fill="url(#hp-bg)" stroke="#F0883E" stroke-opacity="0.35"/>
   <rect x="1" y="1" width="798" height="188" rx="8" fill="url(#hp-grid)"/>
 
-  <g fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.85">
-    <path d="M74 48 L96 61 L96 87 L74 100 L52 87 L52 61 Z" stroke="#F0883E" stroke-width="1.3"/>
-    <path d="M74 62 L86 69 L86 83 L74 90 L62 83 L62 69 Z" stroke="#F0883E" stroke-width="1" stroke-opacity="0.55"/>
-    <circle cx="74" cy="76" r="3" fill="#FF1493" stroke="none"/>
-    <circle cx="74" cy="76" r="8" stroke="#FF1493" stroke-width="0.8" stroke-opacity="0.45"/>
-    <circle cx="74" cy="76" r="14" stroke="#FF1493" stroke-width="0.6" stroke-opacity="0.25"/>
+  <!-- Honeycomb, restored from the original banner and scaled up -->
+  <g transform="translate(2,30) scale(0.95)">
+    <g opacity="0.45" stroke="#F0883E" stroke-width="1" fill="none">
+      <polygon points="55,18 65,12 75,18 75,30 65,36 55,30"/>
+      <polygon points="75,18 85,12 95,18 95,30 85,36 75,30"/>
+      <polygon points="95,18 105,12 115,18 115,30 105,36 95,30"/>
+      <polygon points="45,36 55,30 65,36 65,48 55,54 45,48"/>
+      <polygon points="65,36 75,30 85,36 85,48 75,54 65,48"/>
+      <polygon points="85,36 95,30 105,36 105,48 95,54 85,48"/>
+      <polygon points="105,36 115,30 125,36 125,48 115,54 105,48"/>
+      <polygon points="55,54 65,48 75,54 75,66 65,72 55,66"/>
+      <polygon points="75,54 85,48 95,54 95,66 85,72 75,66"/>
+      <polygon points="95,54 105,48 115,54 115,66 105,72 95,66"/>
+      <polygon points="45,72 55,66 65,72 65,84 55,90 45,84"/>
+      <polygon points="65,72 75,66 85,72 85,84 75,90 65,84"/>
+      <polygon points="85,72 95,66 105,72 105,84 95,90 85,84"/>
+      <polygon points="105,72 115,66 125,72 125,84 115,90 105,84"/>
+      <polygon points="55,90 65,84 75,90 75,102 65,108 55,102"/>
+      <polygon points="75,90 85,84 95,90 95,102 85,108 75,102"/>
+      <polygon points="95,90 105,84 115,90 115,102 105,108 95,102"/>
+    </g>
+    <polygon points="75,54 85,48 95,54 95,66 85,72 75,66" fill="#F0883E" fill-opacity="0.22" stroke="#FFB579" stroke-width="1.3"/>
+    <circle cx="85" cy="60" r="3.2" fill="#FFC08A" filter="url(#hp-trap)"/>
+    <g stroke="#F0883E" stroke-width="0.8" opacity="0.45">
+      <line x1="95" y1="60" x2="128" y2="42"/>
+      <line x1="95" y1="60" x2="128" y2="54"/>
+      <line x1="95" y1="60" x2="128" y2="66"/>
+      <line x1="95" y1="60" x2="128" y2="78"/>
+    </g>
+    <g>
+      <circle cx="128" cy="42" r="2.4" fill="#FF1493" opacity="0.85"/>
+      <circle cx="128" cy="54" r="2.4" fill="#FF1493" opacity="0.7"/>
+      <circle cx="128" cy="66" r="2.4" fill="#FF1493" opacity="0.95"/>
+      <circle cx="128" cy="78" r="2.4" fill="#FF1493" opacity="0.6"/>
+    </g>
   </g>
-  <text x="74" y="124" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="9" fill="#F7B07A" text-anchor="middle" letter-spacing="0.5">LIVE TELEMETRY</text>
-  <text x="74" y="140" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="9" fill="#FF8AC9" text-anchor="middle" letter-spacing="0.5">&lt;60s TO FIRST HIT</text>
+
   <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="middle">
-    <text x="400" y="78" font-size="34" font-weight="700" fill="#F0883E" letter-spacing="9" filter="url(#hp-glow)">THE HONEYPOTS</text>
+    <text x="400" y="78" font-size="22" font-weight="700" fill="#F0883E" letter-spacing="0.5" filter="url(#hp-glow)">SABLE SAINT-CLAIRE &amp; THE HONEYPOTS</text>
     <text x="400" y="104" font-size="12" fill="#c9d1d9" letter-spacing="2">SSH Decoy · Solana Validator · Live Threat Research</text>
     <text x="400" y="132" font-size="10" fill="#8b949e" letter-spacing="0.5">136,128 sessions · 6,145 IPs · 370,429 commands · 147 days · 17 Easter eggs</text>
   </g>

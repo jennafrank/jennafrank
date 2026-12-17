@@ -33,7 +33,7 @@
     <text x="760" y="56" fill="#F0C86B">scan →</text>
     <text x="760" y="72" fill="#E3A72C">brute force →</text>
     <text x="760" y="88" fill="#E3A72C">capture →</text>
-    <text x="760" y="104" fill="#E5484D">analyse</text>
+    <text x="760" y="104" fill="#E5484D">analyze</text>
     <text x="760" y="166" font-size="10" fill="#E3A72C" fill-opacity="0.9">deception · DFIR</text>
   </g>
 </svg>
