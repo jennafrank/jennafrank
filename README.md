@@ -31,7 +31,7 @@ Currently: **Security Operations Manager** - Built Pacific Watch, a SOC on the L
 
 <sub>Three projects that show what I do: detection engineering, threat hunting, and SOC operations.</sub>
 
-### <img src="banner-chokepoints.svg" alt="Detection Chokepoints — Land-and-Run" width="800"/>
+### <a href="https://github.com/iimp0ster/detection-chokepoints"><img src="banner-chokepoints.svg" alt="Detection Chokepoints — Land-and-Run" width="800"/></a>
 
 [![Sigma Rules](https://img.shields.io/badge/Sigma_Rules-FF1493?style=flat-square&labelColor=0d1117)](https://github.com/iimp0ster/detection-chokepoints)
 [![MITRE ATT&CK](https://img.shields.io/badge/MITRE_ATT%26CK-FF1493?style=flat-square&labelColor=0d1117)](https://github.com/iimp0ster/detection-chokepoints)
@@ -44,7 +44,7 @@ My first open-source contribution — merged into Tyler Bohlmann's [Detection Ch
 
 ---
 
-### <img src="harborlight-card.svg" alt="Hunt: Harborlight — Akira Ransomware Intrusion" width="800"/>
+### <a href="https://github.com/jennafrank/akira-ransomware-threat-hunt"><img src="harborlight-card.svg" alt="Hunt: Harborlight — Akira Ransomware Intrusion" width="800"/></a>
 
 [![Microsoft Sentinel](https://img.shields.io/badge/Microsoft_Sentinel-1A6E2E?style=flat-square&labelColor=0d1117)](https://github.com/jennafrank/akira-ransomware-threat-hunt)
 [![KQL](https://img.shields.io/badge/KQL-1A6E2E?style=flat-square&labelColor=0d1117)](https://github.com/jennafrank/akira-ransomware-threat-hunt)
@@ -57,12 +57,12 @@ Reconstructed a full Akira ransomware intrusion across three Windows hosts from 
 
 ---
 
-### <img src="banner-pacific-watch.svg" alt="Pacific Watch — Security Operations Centre" width="800"/>
+### <a href="https://github.com/jennafrank/cyber-range-soc"><img src="banner-pacific-watch.svg" alt="Pacific Watch — Security Operations Centre" width="800"/></a>
 
-[![Microsoft Sentinel](https://img.shields.io/badge/Microsoft_Sentinel-4A8DB7?style=flat-square&labelColor=0d1117)](https://github.com/jennafrank)
-[![KQL](https://img.shields.io/badge/KQL-4A8DB7?style=flat-square&labelColor=0d1117)](https://github.com/jennafrank)
-[![Jira](https://img.shields.io/badge/Jira-4A8DB7?style=flat-square&labelColor=0d1117)](https://github.com/jennafrank)
-[![MITRE ATT&CK](https://img.shields.io/badge/MITRE_ATT%26CK-4A8DB7?style=flat-square&labelColor=0d1117)](https://github.com/jennafrank)
+[![Microsoft Sentinel](https://img.shields.io/badge/Microsoft_Sentinel-4A8DB7?style=flat-square&labelColor=0d1117)](https://github.com/jennafrank/cyber-range-soc)
+[![KQL](https://img.shields.io/badge/KQL-4A8DB7?style=flat-square&labelColor=0d1117)](https://github.com/jennafrank/cyber-range-soc)
+[![Jira](https://img.shields.io/badge/Jira-4A8DB7?style=flat-square&labelColor=0d1117)](https://github.com/jennafrank/cyber-range-soc)
+[![MITRE ATT&CK](https://img.shields.io/badge/MITRE_ATT%26CK-4A8DB7?style=flat-square&labelColor=0d1117)](https://github.com/jennafrank/cyber-range-soc)
 
 The advisory-only SOC I built and run on the Log(N) Pacific cyber range, where beginning analysts learn real SOC work. Detections flow through a Sentinel to Logic Apps to Jira pipeline I built, into Tier 1 and Tier 2 queues, with four-shift handoffs and a seven-value disposition taxonomy. About 50 builders and 15 leaders across six teams. Includes case studies, including the 316-case queue flood that became our detection build standard.
 
@@ -84,7 +84,7 @@ Placed 3rd on the Log(N) Pacific cyber range. A backdoored PyPI release of litel
 
 **[View Report →](https://github.com/jennafrank/ironspine-supply-chain-ir) | [Detections →](https://github.com/jennafrank/ironspine-supply-chain-ir/tree/main/detections)**
 
-### <img src="hartwell-card.svg" alt="Hunt 29: The Hartwell Breach" width="800"/>
+### <a href="https://github.com/jennafrank/hartwell-webshell-threat-hunt"><img src="hartwell-card.svg" alt="Hunt 29: The Hartwell Breach" width="800"/></a>
 
 [![Microsoft Sentinel](https://img.shields.io/badge/Microsoft_Sentinel-FF2E88?style=flat-square&labelColor=0d1117)](https://github.com/jennafrank/hartwell-webshell-threat-hunt)
 [![KQL](https://img.shields.io/badge/KQL-FF2E88?style=flat-square&labelColor=0d1117)](https://github.com/jennafrank/hartwell-webshell-threat-hunt)
@@ -97,12 +97,12 @@ A hypothesis-driven hunt in Microsoft Sentinel on a WordPress web server. An att
 
 ---
 
-### <img src="banner-tideglass.svg" alt="Hunt: TideGlass — Autonomous LLM-Agent Post-Exploitation" width="800"/>
+### <a href="https://github.com/jennafrank/llm-agent-threat-hunt"><img src="banner-tideglass.svg" alt="Hunt: TideGlass — Autonomous LLM-Agent Post-Exploitation" width="800"/></a>
 
-[![Microsoft Sentinel](https://img.shields.io/badge/Microsoft_Sentinel-58A6FF?style=flat-square&labelColor=0d1117)](https://github.com/jennafrank)
-[![KQL](https://img.shields.io/badge/KQL-58A6FF?style=flat-square&labelColor=0d1117)](https://github.com/jennafrank)
-[![MITRE ATT&CK](https://img.shields.io/badge/MITRE_ATT%26CK-58A6FF?style=flat-square&labelColor=0d1117)](https://github.com/jennafrank)
-[![MITRE ATLAS](https://img.shields.io/badge/MITRE_ATLAS-58A6FF?style=flat-square&labelColor=0d1117)](https://github.com/jennafrank)
+[![Microsoft Sentinel](https://img.shields.io/badge/Microsoft_Sentinel-58A6FF?style=flat-square&labelColor=0d1117)](https://github.com/jennafrank/llm-agent-threat-hunt)
+[![KQL](https://img.shields.io/badge/KQL-58A6FF?style=flat-square&labelColor=0d1117)](https://github.com/jennafrank/llm-agent-threat-hunt)
+[![MITRE ATT&CK](https://img.shields.io/badge/MITRE_ATT%26CK-58A6FF?style=flat-square&labelColor=0d1117)](https://github.com/jennafrank/llm-agent-threat-hunt)
+[![MITRE ATLAS](https://img.shields.io/badge/MITRE_ATLAS-58A6FF?style=flat-square&labelColor=0d1117)](https://github.com/jennafrank/llm-agent-threat-hunt)
 
 Scored first place (96/100) out of 39 analysts on the Log(N) Pacific cyber range, won on report quality. Hunted an autonomous AI agent that exploited an unpatched marimo notebook (CVE-2026-39987), stole cloud credentials via IMDS, rotated through a six-IP egress pool against Secrets Manager, moved laterally to a bastion via a stolen SSH key, and exfiltrated 2.8M customer records — all in 52 minutes with zero human input after initial tasking. Every malicious step had a legitimate twin separated by one field. Nine KQL detections authored, mapped to ATT&CK and ATLAS (AML.T0098). Hypothesis proved with two blind spots documented.
 
@@ -110,12 +110,12 @@ Scored first place (96/100) out of 39 analysts on the Log(N) Pacific cyber range
 
 ---
 
-### <img src="meridian-banner-static.svg" alt="Hunt: Meridian — Web App Intrusion" width="800"/>
+### <a href="https://github.com/jennafrank/meridian-investigation"><img src="meridian-banner-static.svg" alt="Hunt: Meridian — Web App Intrusion" width="800"/></a>
 
-[![Microsoft Sentinel](https://img.shields.io/badge/Microsoft_Sentinel-A855F7?style=flat-square&labelColor=0d1117)](https://github.com/jennafrank/hunt-25-meridian)
-[![KQL](https://img.shields.io/badge/KQL-A855F7?style=flat-square&labelColor=0d1117)](https://github.com/jennafrank/hunt-25-meridian)
-[![MITRE ATT&CK](https://img.shields.io/badge/MITRE_ATT%26CK-A855F7?style=flat-square&labelColor=0d1117)](https://github.com/jennafrank/hunt-25-meridian)
-[![PEAK/TaHiTI](https://img.shields.io/badge/PEAK%2FTaHiTI-A855F7?style=flat-square&labelColor=0d1117)](https://github.com/jennafrank/hunt-25-meridian)
+[![Microsoft Sentinel](https://img.shields.io/badge/Microsoft_Sentinel-A855F7?style=flat-square&labelColor=0d1117)](https://github.com/jennafrank/meridian-investigation)
+[![KQL](https://img.shields.io/badge/KQL-A855F7?style=flat-square&labelColor=0d1117)](https://github.com/jennafrank/meridian-investigation)
+[![MITRE ATT&CK](https://img.shields.io/badge/MITRE_ATT%26CK-A855F7?style=flat-square&labelColor=0d1117)](https://github.com/jennafrank/meridian-investigation)
+[![PEAK/TaHiTI](https://img.shields.io/badge/PEAK%2FTaHiTI-A855F7?style=flat-square&labelColor=0d1117)](https://github.com/jennafrank/meridian-investigation)
 
 Scored 100/100 on the Log(N) Pacific cyber range. Hunted a web application intrusion through a patient portal — nmap recon and gobuster directory brute-forcing led to patient data exfiltration 11 minutes before the attacker even had shell access, rewriting the kill chain timeline. Traced LFI via config_viewer.php to SSH lateral movement as svc_backup, SUID privilege escalation through /tmp/rootbash, and 73 C2 beaconing connections blocked by automated sweep remediation. Twelve findings with two-source corroboration, 11 KQL detections, a 23-row kill chain timeline, and four blind spots documented. The patient export happening mid-scan — not post-exploitation — was the analytical pivot that separated this report.
 
@@ -123,12 +123,12 @@ Scored 100/100 on the Log(N) Pacific cyber range. Hunted a web application intru
 
 ---
 
-### <img src="echoleak_card.svg" alt="Hunt: EchoLeak — M365 Copilot Prompt Injection" width="800"/>
+### <a href="https://github.com/jennafrank/operation-echoleak-copilot-hunt"><img src="echoleak_card.svg" alt="Hunt: EchoLeak — M365 Copilot Prompt Injection" width="800"/></a>
 
-[![Microsoft Sentinel](https://img.shields.io/badge/Microsoft_Sentinel-22D3EE?style=flat-square&labelColor=0d1117)](https://github.com/jennafrank/echoleak-copilot-threat-hunt)
-[![KQL](https://img.shields.io/badge/KQL-22D3EE?style=flat-square&labelColor=0d1117)](https://github.com/jennafrank/echoleak-copilot-threat-hunt)
-[![MITRE ATT&CK](https://img.shields.io/badge/MITRE_ATT%26CK-22D3EE?style=flat-square&labelColor=0d1117)](https://github.com/jennafrank/echoleak-copilot-threat-hunt)
-[![MITRE ATLAS](https://img.shields.io/badge/MITRE_ATLAS-22D3EE?style=flat-square&labelColor=0d1117)](https://github.com/jennafrank/echoleak-copilot-threat-hunt)
+[![Microsoft Sentinel](https://img.shields.io/badge/Microsoft_Sentinel-22D3EE?style=flat-square&labelColor=0d1117)](https://github.com/jennafrank/operation-echoleak-copilot-hunt)
+[![KQL](https://img.shields.io/badge/KQL-22D3EE?style=flat-square&labelColor=0d1117)](https://github.com/jennafrank/operation-echoleak-copilot-hunt)
+[![MITRE ATT&CK](https://img.shields.io/badge/MITRE_ATT%26CK-22D3EE?style=flat-square&labelColor=0d1117)](https://github.com/jennafrank/operation-echoleak-copilot-hunt)
+[![MITRE ATLAS](https://img.shields.io/badge/MITRE_ATLAS-22D3EE?style=flat-square&labelColor=0d1117)](https://github.com/jennafrank/operation-echoleak-copilot-hunt)
 
 Placed third (94/100, Exceptional) on the Log(N) Pacific cyber range. The first AI-agent hunt in the series — an indirect prompt-injection attack against Microsoft 365 Copilot, where the "attacker" is the company's own assistant following hidden instructions in a document it was asked to summarize. No malware, no new process, no credential theft: one opened email, and Copilot read thirteen files it was never asked for and staged their names into image links pointing at an attacker host, all in under four minutes inside a valid session. There's nothing on disk to hunt, so the signals are semantic and live in the Copilot audit stream — not EDR or network tables, where a conventional SOC is blind. Authored ten KQL detections mapped to ATT&CK and ATLAS (AML.T0051.001, AML.T0056), including a session-correlation rule that scores a session by how many attack behaviors co-occur. Every claim graded Recorded, Assessed, or Not established — the reads and link-staging are recorded; delivery is not, and the report says so. EchoLeak is a real M365 Copilot vulnerability (CVE-2025-32711): the emerging class of AI-agent attacks classic SOC telemetry can't see.
 
@@ -136,7 +136,7 @@ Placed third (94/100, Exceptional) on the Log(N) Pacific cyber range. The first 
 
 ---
 
-### <img src="jadepuffer-card.svg" alt="Hunt: JADEPUFFER — Agentic Ransomware" width="800"/>
+### <a href="https://github.com/jennafrank/threat-hunt-agentic-ransomware"><img src="jadepuffer-card.svg" alt="Hunt: JADEPUFFER — Agentic Ransomware" width="800"/></a>
 
 [![Microsoft Sentinel](https://img.shields.io/badge/Microsoft_Sentinel-2FBF8F?style=flat-square&logo=microsoftazure&logoColor=white&labelColor=0d1117)](https://github.com/jennafrank/threat-hunt-agentic-ransomware)
 [![KQL](https://img.shields.io/badge/KQL-2FBF8F?style=flat-square&labelColor=0d1117)](https://github.com/jennafrank/threat-hunt-agentic-ransomware)
@@ -152,7 +152,7 @@ One sentence of instruction. Seventeen minutes. Four hosts. Zero humans. I trace
 
 <sub>Full investigations from first signal to containment, with timelines, findings and named gaps.</sub>
 
-### <img src="quartzfang-card.svg" alt="Incident Response: QUARTZFANG — SSRF to Root" width="800"/>
+### <a href="https://github.com/jennafrank/quartzfang-incident-response"><img src="quartzfang-card.svg" alt="Incident Response: QUARTZFANG — SSRF to Root" width="800"/></a>
 
 [![Microsoft Sentinel](https://img.shields.io/badge/Microsoft_Sentinel-B8F53A?style=flat-square&labelColor=0d1117)](https://github.com/jennafrank/quartzfang-incident-response)
 [![KQL](https://img.shields.io/badge/KQL-B8F53A?style=flat-square&labelColor=0d1117)](https://github.com/jennafrank/quartzfang-incident-response)
@@ -165,14 +165,14 @@ A full incident response report (NIST SP 800-61r3 / SANS PICERL), reconstructed 
 
 ---
 
-### <img src="inc-2026-87241-card.svg" alt="INC-2026-87241: Cloud Identity Compromise & BEC" width="800"/>
+### <a href="https://github.com/jennafrank/INC-2026-87241-EPIC-Investigation"><img src="inc-2026-87241-card.svg" alt="INC-2026-87241: Cloud Identity Compromise & BEC" width="800"/></a>
 
 [![Microsoft Sentinel](https://img.shields.io/badge/Microsoft_Sentinel-FF6B6B?style=flat-square&logo=microsoftazure&logoColor=white&labelColor=0d1117)](https://github.com/jennafrank/INC-2026-87241-EPIC-Investigation)
 [![Microsoft 365](https://img.shields.io/badge/Microsoft_365-FF6B6B?style=flat-square&logoColor=white&labelColor=0d1117)](https://github.com/jennafrank/INC-2026-87241-EPIC-Investigation)
 [![Entra ID](https://img.shields.io/badge/Entra_ID-FF6B6B?style=flat-square&labelColor=0d1117)](https://github.com/jennafrank/INC-2026-87241-EPIC-Investigation)
 [![KQL](https://img.shields.io/badge/KQL-FF6B6B?style=flat-square&labelColor=0d1117)](https://github.com/jennafrank/INC-2026-87241-EPIC-Investigation)
 
-A full investigation of a Microsoft 365 account takeover. The attacker used legacy authentication to bypass Conditional Access, signed in 583 times with MFA satisfied zero times, ran Graph API reconnaissance, exfiltrated files, and sent a fraudulent payment request to the CFO. Persistence came from inbox rules and a Power Automate flow. Includes the timeline and 5 KQL detections.
+A full investigation of a Microsoft 365 account takeover. The attacker signed in through the browser as a finance user with a single factor. No Conditional Access policy applied, and the tenant relied on Security Defaults. They then ran Graph API reconnaissance, downloaded three files within about a second, and sent a fraudulent payment request to the CFO. Across 284 sign-in records from the attacker's IP, not one shows a satisfied MFA requirement; where MFA was required, it blocked all 13 attempts. Persistence came from two inbox rules and a Power Automate flow that a password reset does not touch. Includes the timeline and 5 KQL detections.
 
 **[View Project →](https://github.com/jennafrank/INC-2026-87241-EPIC-Investigation)**
 
@@ -182,7 +182,7 @@ A full investigation of a Microsoft 365 account takeover. The attacker used lega
 
 <sub>How detections get researched, built, tested and released.</sub>
 
-![Pacific Watch Detection Engineering](/pacific-watch-detection-engineering-banner.png)
+[![Pacific Watch Detection Engineering](/pacific-watch-detection-engineering-banner.png)](https://github.com/jennafrank/pacific-watch-detection-engineering)
 
 ### 🔬 [Pacific Watch Detection Engineering](https://github.com/jennafrank/pacific-watch-detection-engineering)
 
@@ -201,12 +201,12 @@ The Detection Build Card I wrote: the research-to-release standard every Pacific
 
 <sub>Live decoys on the open internet, capturing real attacker behavior.</sub>
 
-### <img src="banner-honeypots.svg" alt="Sable Saint-Claire & The Honeypots" width="800"/>
+### <a href="https://github.com/jennafrank/the-honeypots"><img src="banner-honeypots.svg" alt="Sable Saint-Claire & The Honeypots" width="800"/></a>
 
-[![Python](https://img.shields.io/badge/Python-F0883E?style=flat-square&labelColor=0d1117)](https://github.com/jennafrank)
-[![Docker](https://img.shields.io/badge/Docker-F0883E?style=flat-square&labelColor=0d1117)](https://github.com/jennafrank)
-[![Azure](https://img.shields.io/badge/Azure-F0883E?style=flat-square&labelColor=0d1117)](https://github.com/jennafrank)
-[![MITRE ATT&CK](https://img.shields.io/badge/MITRE_ATT%26CK-F0883E?style=flat-square&labelColor=0d1117)](https://github.com/jennafrank)
+[![Python](https://img.shields.io/badge/Python-F0883E?style=flat-square&labelColor=0d1117)](https://github.com/jennafrank/the-honeypots)
+[![Docker](https://img.shields.io/badge/Docker-F0883E?style=flat-square&labelColor=0d1117)](https://github.com/jennafrank/the-honeypots)
+[![Azure](https://img.shields.io/badge/Azure-F0883E?style=flat-square&labelColor=0d1117)](https://github.com/jennafrank/the-honeypots)
+[![MITRE ATT&CK](https://img.shields.io/badge/MITRE_ATT%26CK-F0883E?style=flat-square&labelColor=0d1117)](https://github.com/jennafrank/the-honeypots)
 
 A live SSH honeypot disguised as a Solana validator node, built from scratch and exposed to the open internet for 146 days (Apr 27 – Sep 21, 2026). 17 Easter eggs, canary tokens, and a real-time attack dashboard. Captured brute-force campaigns, credential-stuffing waves, and post-auth reconnaissance from real attackers — then wrote detection rules and a full research writeup from the telemetry. And one very glamorous gotcha moment.
 
@@ -214,7 +214,7 @@ A live SSH honeypot disguised as a Solana validator node, built from scratch and
 
 ---
 
-### <img src="honeynet_card.svg" alt="Healthcare Enterprise Honeynet" width="800"/>
+### <a href="https://github.com/jennafrank/healthcare-enterprise-honeynet"><img src="honeynet_card.svg" alt="Healthcare Enterprise Honeynet" width="800"/></a>
 
 [![Microsoft Azure](https://img.shields.io/badge/Microsoft_Azure-E3A72C?style=flat-square&labelColor=0d1117)](https://github.com/jennafrank/healthcare-enterprise-honeynet)
 [![Honeypots](https://img.shields.io/badge/Honeypots-E3A72C?style=flat-square&labelColor=0d1117)](https://github.com/jennafrank/healthcare-enterprise-honeynet)
@@ -223,7 +223,7 @@ A live SSH honeypot disguised as a Solana validator node, built from scratch and
 
 Two decoy organizations — a healthcare provider (Cascade Medical) and an HR department (Meridian HR) — built from scratch in Azure, peered over a VNet, and funneled into one investigation view. Both nodes sit on the open internet and take real attacker traffic: 544 sessions against Meridian HR (SSH, LDAP, MongoDB, Redis, Kerberos) and 4,292 against Cascade Medical, where Telnet and VNC brute-forcing dominated. The high-interest sessions surface the behavior that matters — Kerberos AS-REQ and TGS-REQ activity, repeated Telnet credential attempts — not just raw hit counts. A collaborative build run with a second analyst on the peer node, this is deception engineering end to end: stand up believable targets, capture live adversary behavior, and triage it in a single pane instead of two disconnected feeds.
 
-**[View Project →](https://github.com/jennafrank/healthcare-enterprise-honeynet)** &nbsp;|&nbsp; **[Dashboard →](https://github.com/jennafrank/healthcare-enterprise-honeynet/tree/main/docs/images)**
+**[View Project →](https://github.com/jennafrank/healthcare-enterprise-honeynet)** &nbsp;|&nbsp; **[Dashboard →](https://github.com/jennafrank/healthcare-enterprise-honeynet/blob/main/docs/healthcare-honeynet.png)**
 
 ---
 
