@@ -1,21 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="120" viewBox="0 0 800 120" role="img" aria-label="Hunt 29: The Hartwell Breach - web shell, three visits, host restart">
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="190" viewBox="0 0 800 190" role="img" aria-label="Hunt 29: The Hartwell Breach">
   <defs>
     <linearGradient id="hw-bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#1a0b14"/>
-      <stop offset="1" stop-color="#3a0d26"/>
+      <stop offset="0" stop-color="#1d0716"/><stop offset="1" stop-color="#0b0e13"/>
     </linearGradient>
+    <filter id="hw-glow" x="-20%" y="-50%" width="140%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="hw-grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M20 0H0V20" fill="none" stroke="#FF2E88" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
   </defs>
-  <rect width="800" height="120" rx="10" fill="url(#hw-bg)"/>
-  <rect x="24" y="18" width="5" height="84" rx="2.5" fill="#ff2e88"/>
-  <text x="46" y="36" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" letter-spacing="2.5" fill="#ff8cc0">THREAT HUNT 29 · MICROSOFT SENTINEL · KQL</text>
-  <text x="46" y="66" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="27" font-weight="700" fill="#ffffff">The Hartwell Breach</text>
-  <text x="46" y="87" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#e8c9d8">PHP web shell · three attacker visits · hidden core-file backdoor · host restart</text>
-  <text x="46" y="104" font-family="Consolas, Menlo, monospace" font-size="10.5" fill="#ff8cc0">auditd · Sysmon for Linux · Apache · 4 detection rules run over the window</text>
-  <g transform="translate(700,60)" fill="none" stroke="#ff2e88" stroke-width="2.5">
-    <circle r="40" opacity="0.35"/>
-    <circle r="26" opacity="0.6"/>
-    <circle r="12"/>
-    <line x1="-48" y1="0" x2="48" y2="0" opacity="0.5"/>
-    <line x1="0" y1="-48" x2="0" y2="48" opacity="0.5"/>
+  <rect x="0.5" y="0.5" width="799" height="189" rx="8" fill="url(#hw-bg)" stroke="#FF2E88" stroke-opacity="0.35"/>
+  <rect x="1" y="1" width="798" height="188" rx="8" fill="url(#hw-grid)"/>
+
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.85">
+    <rect x="34" y="50" width="80" height="18" rx="2" stroke="#FF8CC0" stroke-width="1.1"/>
+    <text x="40" y="63" font-family="ui-monospace,Menlo,monospace" font-size="8.5" fill="#FF8CC0" stroke="none">visit 1</text>
+    <rect x="34" y="74" width="80" height="18" rx="2" stroke="#FF8CC0" stroke-width="1.1"/>
+    <text x="40" y="87" font-family="ui-monospace,Menlo,monospace" font-size="8.5" fill="#FF8CC0" stroke="none">visit 2</text>
+    <rect x="34" y="98" width="80" height="18" rx="2" stroke="#FF2E88" stroke-width="1.3"/>
+    <text x="40" y="111" font-family="ui-monospace,Menlo,monospace" font-size="8.5" fill="#FF2E88" stroke="none">visit 3</text>
+    <path d="M118 59 Q130 86 118 107" stroke="#FF2E88" stroke-width="1" stroke-opacity="0.45"/>
+  </g>
+  <text x="74" y="136" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="9" fill="#FF8CC0" text-anchor="middle" letter-spacing="0.5">ONE DAY</text>
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="middle">
+    <text x="400" y="78" font-size="34" font-weight="700" fill="#FF2E88" letter-spacing="9" filter="url(#hw-glow)">HARTWELL</text>
+    <text x="400" y="104" font-size="12" fill="#c9d1d9" letter-spacing="2">PHP Web Shell · WordPress · Threat Hunt</text>
+    <text x="400" y="132" font-size="10" fill="#8b949e" letter-spacing="0.8">3 attacker visits · core-file backdoor · 4 detection rules · host restart</text>
+  </g>
+
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" text-anchor="end" fill-opacity="0.95">
+    <text x="760" y="40" fill="#FF8CC0">nmap →</text>
+    <text x="760" y="56" fill="#FF8CC0">health-check.php →</text>
+    <text x="760" y="72" fill="#FF2E88">/dev/shm implant →</text>
+    <text x="760" y="88" fill="#FF2E88">version.php →</text>
+    <text x="760" y="104" fill="#E8C9D8">77-min blackout</text>
+    <text x="760" y="166" font-size="10" fill="#FF2E88" fill-opacity="0.9">auditd · Sysmon · Apache</text>
   </g>
 </svg>

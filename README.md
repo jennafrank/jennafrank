@@ -38,7 +38,7 @@ Currently: **Security Operations Manager** - Built Pacific Watch, a SOC on the L
 [![Lab Validated](https://img.shields.io/badge/Lab_Validated-FF1493?style=flat-square&labelColor=0d1117)](https://github.com/iimp0ster/detection-chokepoints)
 [![Open Source](https://img.shields.io/badge/Open_Source_Contributor-FF1493?style=flat-square&labelColor=0d1117)](https://github.com/iimp0ster/detection-chokepoints/pull/191)
 
-My first open-source contribution — merged into Tyler Bohlmann's [Detection Chokepoints](https://github.com/iimp0ster/detection-chokepoints) framework. I wrote the full chokepoint documentation, a three-tier Sigma rule set (Research → Hunt → Analyst), a lab emulation script, and a validated evidence pack for the Land-and-Run chokepoint. The invariant: code staged as a file in a shared-writable Linux directory must be written before it can be consumed — an unavoidable step attackers cannot bypass. Seven delivery methods validated (curl, wget, scp, sftp, base64 decode, heredoc, echo) across Debian 12 and Rocky 9 with auditd and Sysmon for Linux. Mapped to T1105, T1059.004, T1053.003, and T1564.001. Co-authored with @SancLogic.
+My first open-source contribution — merged into Tyler Bohlmann's [Detection Chokepoints](https://github.com/iimp0ster/detection-chokepoints) framework. I wrote the full chokepoint documentation, a three-tier Sigma rule set (Research → Hunt → Analyst), a lab emulation script, and a validated evidence pack for the Land-and-Run chokepoint. The invariant: code staged as a file in a shared-writable Linux directory must be written before it can be consumed — an unavoidable step attackers cannot bypass. Seven delivery methods validated (curl, wget, scp, sftp, base64 decode, heredoc, echo) across Debian 12 and Rocky 9 with auditd and Sysmon for Linux. Mapped to T1105, T1059.004 and T1053.003. Co-authored with @SancLogic.
 
 **[View Published Chokepoint →](https://iimp0ster.github.io/detection-chokepoints/chokepoints/ssh-land-and-run/)** &nbsp;|&nbsp; **[Emulation Script →](https://iimp0ster.github.io/detection-chokepoints/chokepoints/ssh-land-and-run/#emulation)** &nbsp;|&nbsp; **[View PR →](https://github.com/iimp0ster/detection-chokepoints/pull/191)**
 
@@ -117,7 +117,7 @@ Scored first place (96/100) out of 39 analysts on the Log(N) Pacific cyber range
 [![MITRE ATT&CK](https://img.shields.io/badge/MITRE_ATT%26CK-A855F7?style=flat-square&labelColor=0d1117)](https://github.com/jennafrank/meridian-investigation)
 [![PEAK/TaHiTI](https://img.shields.io/badge/PEAK%2FTaHiTI-A855F7?style=flat-square&labelColor=0d1117)](https://github.com/jennafrank/meridian-investigation)
 
-Scored 100/100 on the Log(N) Pacific cyber range. Hunted a web application intrusion through a patient portal — nmap recon and gobuster directory brute-forcing led to patient data exfiltration 11 minutes before the attacker even had shell access, rewriting the kill chain timeline. Traced LFI via config_viewer.php to SSH lateral movement as svc_backup, SUID privilege escalation through /tmp/rootbash, and 73 C2 beaconing connections blocked by automated sweep remediation. Twelve findings with two-source corroboration, 11 KQL detections, a 23-row kill chain timeline, and four blind spots documented. The patient export happening mid-scan — not post-exploitation — was the analytical pivot that separated this report.
+Scored 100/100 and placed first on the Log(N) Pacific cyber range. Hunted a web application intrusion on a patient portal, reconstructed from logs alone. The attacker used a file inclusion flaw to read a credentials file, logged in over SSH 57 seconds later as a service account, and reached root through a SUID copy of bash. The defense stack reported 73 blocked exfiltration events, and I traced every one to the attacker's own SSH session rather than C2. I also flagged a recorded patient data export that no web or database log could confirm. Includes 12 findings, 12 KQL detections and 8 documented telemetry gaps.
 
 **[View Report →](https://github.com/jennafrank/meridian-investigation)**
 
@@ -182,7 +182,7 @@ A full investigation of a Microsoft 365 account takeover. The attacker signed in
 
 <sub>How detections get researched, built, tested and released.</sub>
 
-[![Pacific Watch Detection Engineering](/pacific-watch-detection-engineering-banner.png)](https://github.com/jennafrank/pacific-watch-detection-engineering)
+<a href="https://github.com/jennafrank/pacific-watch-detection-engineering"><img src="banner-detection-engineering.svg" alt="Pacific Watch Detection Engineering" width="800"/></a>
 
 ### 🔬 [Pacific Watch Detection Engineering](https://github.com/jennafrank/pacific-watch-detection-engineering)
 
@@ -208,7 +208,7 @@ The Detection Build Card I wrote: the research-to-release standard every Pacific
 [![Azure](https://img.shields.io/badge/Azure-F0883E?style=flat-square&labelColor=0d1117)](https://github.com/jennafrank/the-honeypots)
 [![MITRE ATT&CK](https://img.shields.io/badge/MITRE_ATT%26CK-F0883E?style=flat-square&labelColor=0d1117)](https://github.com/jennafrank/the-honeypots)
 
-A live SSH honeypot disguised as a Solana validator node, built from scratch and exposed to the open internet for 146 days (Apr 27 – Sep 21, 2026). 17 Easter eggs, canary tokens, and a real-time attack dashboard. Captured brute-force campaigns, credential-stuffing waves, and post-auth reconnaissance from real attackers — then wrote detection rules and a full research writeup from the telemetry. And one very glamorous gotcha moment.
+A live SSH honeypot disguised as a Solana validator node, built from scratch and exposed to the open internet for 147 days (Apr 27 – Sep 21, 2026). 17 Easter eggs, canary tokens, and a real-time attack dashboard. Captured brute-force campaigns, credential-stuffing waves, and post-auth reconnaissance from real attackers — then wrote detection rules and a full research writeup from the telemetry. And one very glamorous gotcha moment.
 
 **[View Project →](https://github.com/jennafrank/the-honeypots)**
 
@@ -221,9 +221,9 @@ A live SSH honeypot disguised as a Solana validator node, built from scratch and
 [![Deception Engineering](https://img.shields.io/badge/Deception_Engineering-E3A72C?style=flat-square&labelColor=0d1117)](https://github.com/jennafrank/healthcare-enterprise-honeynet)
 [![MITRE ATT&CK](https://img.shields.io/badge/MITRE_ATT%26CK-E3A72C?style=flat-square&labelColor=0d1117)](https://github.com/jennafrank/healthcare-enterprise-honeynet)
 
-Two decoy organizations — a healthcare provider (Cascade Medical) and an HR department (Meridian HR) — built from scratch in Azure, peered over a VNet, and funneled into one investigation view. Both nodes sit on the open internet and take real attacker traffic: 544 sessions against Meridian HR (SSH, LDAP, MongoDB, Redis, Kerberos) and 4,292 against Cascade Medical, where Telnet and VNC brute-forcing dominated. The high-interest sessions surface the behavior that matters — Kerberos AS-REQ and TGS-REQ activity, repeated Telnet credential attempts — not just raw hit counts. A collaborative build run with a second analyst on the peer node, this is deception engineering end to end: stand up believable targets, capture live adversary behavior, and triage it in a single pane instead of two disconnected feeds.
+Two decoy organizations, a healthcare provider (Cascade Medical) and an HR department (Meridian HR), built in Azure, peered over a VNet and funneled into one investigation view. In about a day and a half per node, Meridian HR logged 444 sessions from 208 IP addresses and Cascade Medical logged 2,458 sessions from 122. Nearly all of it was internet-wide scanning and credential guessing, led by Telnet and VNC attempts against the hospital. Built with a second analyst on the peer node.
 
-**[View Project →](https://github.com/jennafrank/healthcare-enterprise-honeynet)** &nbsp;|&nbsp; **[Dashboard →](https://github.com/jennafrank/healthcare-enterprise-honeynet/blob/main/docs/healthcare-honeynet.png)**
+**[View Project →](https://github.com/jennafrank/healthcare-enterprise-honeynet)** &nbsp;|&nbsp; **[Findings →](https://github.com/jennafrank/healthcare-enterprise-honeynet#services-covered)**
 
 ---
 
@@ -239,7 +239,7 @@ Two decoy organizations — a healthcare provider (Cascade Medical) and an HR de
 [![STIG Compliant](https://img.shields.io/badge/STIG_Compliant-FF1493?style=flat-square&labelColor=0d1117)](https://github.com/jennafrank/imperial-stig-strikes-back)
 [![Audit Policy](https://img.shields.io/badge/Audit_Policy-FF1493?style=flat-square&labelColor=0d1117)](https://github.com/jennafrank/imperial-stig-strikes-back)
 
-Comprehensive Windows 11 STIG compliance remediation. 11 HIGH severity findings remediated through tactical PowerShell operations. 100 → 115 STIG items brought into compliance. Imperial Command's security hardening directive, fully executed.
+Comprehensive Windows 11 STIG compliance remediation. 11 HIGH severity findings remediated through tactical PowerShell operations. Imperial Command's security hardening directive, fully executed.
 
 **[View Campaign →](https://github.com/jennafrank/imperial-stig-strikes-back)**
 

@@ -1,29 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="120" viewBox="0 0 800 120">
-<defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0" stop-color="#140f08"/><stop offset="1" stop-color="#080b12"/></linearGradient>
-  <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
-    <stop offset="0" stop-color="#e3a72c" stop-opacity="0.15"/>
-    <stop offset="1" stop-color="#e3a72c" stop-opacity="0"/></radialGradient>
-</defs>
-<rect x="0" y="0" width="800" height="120" rx="10" fill="url(#bg)"/>
-<ellipse cx="410" cy="56" rx="330" ry="66" fill="url(#glow)"/>
-<rect x="1.5" y="1.5" width="797" height="117" rx="9" fill="none" stroke="#e3a72c" stroke-opacity="0.35" stroke-width="1"/>
-<rect x="2" y="2" width="796" height="1.5" rx="0.75" fill="#e3a72c" fill-opacity="0.5"/>
-<text x="40" y="22" font-family="ui-monospace, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="8" letter-spacing="2" fill="#e3a72c" fill-opacity="0.9">AZURE HONEYNET</text>
-<rect x="40" y="30" width="146" height="28" rx="5" fill="#0c1320" stroke="#e3a72c" stroke-opacity="0.55" stroke-width="1"/><circle cx="51" cy="44" r="3.5" fill="#e3a72c"/><text x="60" y="42" font-family="ui-monospace, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#e3a72c">CASCADE MEDICAL</text><text x="60" y="53" font-family="ui-monospace, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="7" letter-spacing="0.4" fill="#7f97a4">HEALTHCARE NODE</text>
-<circle cx="24" cy="44" r="2.5" fill="#e5484d"/><line x1="27" y1="44" x2="38" y2="44" stroke="#e5484d" stroke-opacity="0.5" stroke-width="1"/>
-<rect x="40" y="80" width="146" height="28" rx="5" fill="#0c1320" stroke="#e3a72c" stroke-opacity="0.55" stroke-width="1"/><circle cx="51" cy="94" r="3.5" fill="#e3a72c"/><text x="60" y="92" font-family="ui-monospace, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#e3a72c">MERIDIAN HR</text><text x="60" y="103" font-family="ui-monospace, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="7" letter-spacing="0.4" fill="#7f97a4">WIN SERVER 2025</text>
-<circle cx="24" cy="94" r="2.5" fill="#e5484d"/><line x1="27" y1="94" x2="38" y2="94" stroke="#e5484d" stroke-opacity="0.5" stroke-width="1"/>
-<line x1="113" y1="58" x2="113" y2="80" stroke="#e3a72c" stroke-opacity="0.6" stroke-width="1.2" stroke-dasharray="3 3"/>
-<text x="120" y="72" font-family="ui-monospace, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="7" letter-spacing="0.8" fill="#b9924a">VNET PEER</text>
-<text x="420" y="56" text-anchor="middle" font-family="ui-monospace, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="29" font-weight="700" letter-spacing="7" fill="#e3a72c">HONEYNET</text>
-<text x="420" y="78" text-anchor="middle" font-family="ui-monospace, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="10" letter-spacing="2.5" fill="#b9924a">TWO-NODE AZURE DECEPTION ENVIRONMENT</text>
-<text x="420" y="98" text-anchor="middle" xml:space="preserve" font-family="ui-monospace, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="9" letter-spacing="0.4" fill="#7f97a4">2 NODES  ·  VNET PEERING  ·  REAL ATTACKS  ·  SENTINEL</text>
-<text x="766" y="24" text-anchor="end" font-family="ui-monospace, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="8.5" letter-spacing="0.8" fill="#b9924a">RECON</text>
-<text x="766" y="38" text-anchor="end" font-family="ui-monospace, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="8.5" letter-spacing="0.8" fill="#b9924a">SCAN</text>
-<text x="766" y="52" text-anchor="end" font-family="ui-monospace, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="8.5" letter-spacing="0.8" fill="#e3a72c">BRUTE FORCE</text>
-<text x="766" y="66" text-anchor="end" font-family="ui-monospace, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="8.5" letter-spacing="0.8" fill="#e3a72c">CAPTURE</text>
-<text x="766" y="80" text-anchor="end" font-family="ui-monospace, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="8.5" letter-spacing="0.8" fill="#2ea043">ANALYZE</text>
-<text x="766" y="98" text-anchor="end" font-family="ui-monospace, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="8" letter-spacing="0.8" fill="#e3a72c">DECEPTION &amp; DFIR</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="190" viewBox="0 0 800 190" role="img" aria-label="Healthcare Enterprise Honeynet">
+  <defs>
+    <linearGradient id="hn-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1a1206"/><stop offset="1" stop-color="#0a0d12"/>
+    </linearGradient>
+    <filter id="hn-glow" x="-20%" y="-50%" width="140%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="hn-grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M20 0H0V20" fill="none" stroke="#E3A72C" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="799" height="189" rx="8" fill="url(#hn-bg)" stroke="#E3A72C" stroke-opacity="0.35"/>
+  <rect x="1" y="1" width="798" height="188" rx="8" fill="url(#hn-grid)"/>
+
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.85">
+    <rect x="30" y="52" width="46" height="26" rx="3" stroke="#E3A72C" stroke-width="1.2"/>
+    <text x="53" y="68" font-family="ui-monospace,Menlo,monospace" font-size="7.5" fill="#E3A72C" text-anchor="middle" stroke="none">MERIDIAN</text>
+    <rect x="30" y="94" width="46" height="26" rx="3" stroke="#B9924A" stroke-width="1.2"/>
+    <text x="53" y="110" font-family="ui-monospace,Menlo,monospace" font-size="7.5" fill="#B9924A" text-anchor="middle" stroke="none">CASCADE</text>
+    <path d="M76 65 Q100 86 76 107" stroke="#E5484D" stroke-width="1.1" stroke-opacity="0.65"/>
+    <circle cx="97" cy="86" r="3" fill="#E5484D" stroke="none"/>
+  </g>
+  <text x="62" y="140" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="9" fill="#F0C86B" text-anchor="middle" letter-spacing="0.5">VNET PEERED</text>
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="middle">
+    <text x="400" y="78" font-size="34" font-weight="700" fill="#E3A72C" letter-spacing="9" filter="url(#hn-glow)">HONEYNET</text>
+    <text x="400" y="104" font-size="12" fill="#c9d1d9" letter-spacing="2">Two-Node Azure Deception Environment</text>
+    <text x="400" y="132" font-size="10" fill="#8b949e" letter-spacing="1">2 nodes · VNet peering · real attacker traffic · Sentinel</text>
+  </g>
+
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" text-anchor="end" fill-opacity="0.95">
+    <text x="760" y="40" fill="#F0C86B">recon →</text>
+    <text x="760" y="56" fill="#F0C86B">scan →</text>
+    <text x="760" y="72" fill="#E3A72C">brute force →</text>
+    <text x="760" y="88" fill="#E3A72C">capture →</text>
+    <text x="760" y="104" fill="#E5484D">analyse</text>
+    <text x="760" y="166" font-size="10" fill="#E3A72C" fill-opacity="0.9">deception · DFIR</text>
+  </g>
 </svg>

@@ -1,98 +1,65 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 120" width="800" height="120">
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="190" viewBox="0 0 800 190" role="img" aria-label="Hunt: Meridian — Web App Intrusion">
   <defs>
-    <linearGradient id="md-bg" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#0d1117"/>
-      <stop offset="50%" stop-color="#0f1319"/>
-      <stop offset="100%" stop-color="#0d1117"/>
+    <linearGradient id="md-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#11101c"/><stop offset="1" stop-color="#0b0e13"/>
     </linearGradient>
-    <filter id="md-glow">
-      <feGaussianBlur stdDeviation="3" result="blur"/>
-      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    <filter id="md-glow" x="-20%" y="-50%" width="140%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
+    <pattern id="md-grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M20 0H0V20" fill="none" stroke="#A855F7" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
   </defs>
+  <rect x="0.5" y="0.5" width="799" height="189" rx="8" fill="url(#md-bg)" stroke="#A855F7" stroke-opacity="0.35"/>
+  <rect x="1" y="1" width="798" height="188" rx="8" fill="url(#md-grid)"/>
 
-  <!-- Background -->
-  <rect width="800" height="120" fill="url(#md-bg)"/>
+  <!-- left: web attack chain, recon through root backdoor -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.75">
+    <rect x="34" y="50" width="22" height="17" rx="2" stroke="#A855F7" stroke-width="1.1"/>
+    <line x1="34" y1="57" x2="56" y2="57" stroke="#A855F7" stroke-width="0.8" stroke-opacity="0.6"/>
+    <circle cx="38" cy="53.5" r="1.2" fill="#A855F7" stroke="none"/>
+    <circle cx="43" cy="53.5" r="1.2" fill="#A855F7" stroke="none"/>
+    <line x1="45" y1="67" x2="45" y2="76" stroke="#A855F7" stroke-width="0.8" stroke-opacity="0.6"/>
+    <polygon points="45,79 42.6,74 47.4,74" fill="#A855F7" stroke="none" opacity="0.8"/>
 
-  <!-- Border -->
-  <rect x="1" y="1" width="798" height="118" rx="4" fill="none" stroke="#A855F7" stroke-opacity="0.25" stroke-width="1"/>
+    <rect x="32" y="81" width="26" height="14" rx="1.5" stroke="#C084FC" stroke-width="1.1"/>
+    <line x1="36" y1="86" x2="41" y2="86" stroke="#C084FC" stroke-width="0.8"/>
+    <line x1="36" y1="90" x2="54" y2="90" stroke="#C084FC" stroke-width="0.8" stroke-opacity="0.45"/>
+    <line x1="58" y1="88" x2="68" y2="88" stroke="#C084FC" stroke-width="0.8" stroke-opacity="0.6"/>
+    <polygon points="71,88 66,85.6 66,90.4" fill="#C084FC" stroke="none" opacity="0.8"/>
 
-  <!-- Left side - web attack chain visualization -->
-  <g opacity="0.35">
-    <!-- Browser/request icon -->
-    <rect x="30" y="22" width="18" height="14" rx="2" fill="none" stroke="#A855F7" stroke-width="0.8"/>
-    <line x1="30" y1="28" x2="48" y2="28" stroke="#A855F7" stroke-width="0.5" stroke-opacity="0.5"/>
-    <circle cx="33" cy="25" r="1" fill="#A855F7"/>
-    <circle cx="37" cy="25" r="1" fill="#A855F7"/>
+    <rect x="72" y="79" width="24" height="18" rx="2" stroke="#FF1493" stroke-width="1.1"/>
+    <text x="76" y="92" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="8.5" fill="#FF1493" stroke="none">$_</text>
+    <line x1="96" y1="88" x2="106" y2="88" stroke="#FF1493" stroke-width="0.8" stroke-opacity="0.6"/>
+    <polygon points="109,88 104,85.6 104,90.4" fill="#FF1493" stroke="none" opacity="0.8"/>
 
-    <!-- Arrow down to server -->
-    <line x1="39" y1="36" x2="39" y2="44" stroke="#A855F7" stroke-width="0.5" stroke-opacity="0.5"/>
-    <polygon points="39,46 37,42 41,42" fill="#A855F7" opacity="0.5"/>
+    <rect x="110" y="83" width="14" height="12" rx="1.5" stroke="#E3B341" stroke-width="1.1"/>
+    <path d="M113.5 83 L113.5 78.5 Q113.5 75.5 117 75.5 Q120.5 75.5 120.5 78.5 L120.5 83" stroke="#E3B341" stroke-width="1.1"/>
+    <circle cx="117" cy="89" r="1.7" fill="#E3B341" stroke="none"/>
+  </g>
+  <g font-family="ui-monospace,Menlo,Consolas,monospace" font-size="9" text-anchor="middle">
+    <text x="45" y="112" fill="#C084FC">recon</text>
+    <text x="84" y="112" fill="#FF1493">LFI&#8594;SSH</text>
+    <text x="117" y="112" fill="#E3B341">root</text>
+  </g>
+  <line x1="32" y1="126" x2="134" y2="126" stroke="#A855F7" stroke-opacity="0.3" stroke-width="0.8"/>
+  <text x="83" y="140" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="9" fill="#9b8bb4" text-anchor="middle" letter-spacing="0.5">LFI &#8594; ROOT</text>
 
-    <!-- Server box -->
-    <rect x="28" y="47" width="22" height="12" rx="1" fill="none" stroke="#C084FC" stroke-width="0.8"/>
-    <line x1="31" y1="52" x2="35" y2="52" stroke="#C084FC" stroke-width="0.5"/>
-    <line x1="31" y1="55" x2="47" y2="55" stroke="#C084FC" stroke-width="0.5" stroke-opacity="0.3"/>
-
-    <!-- Arrow to shell -->
-    <line x1="50" y1="53" x2="62" y2="53" stroke="#C084FC" stroke-width="0.5" stroke-opacity="0.5"/>
-    <polygon points="64,53 60,51 60,55" fill="#C084FC" opacity="0.5"/>
-
-    <!-- Terminal/shell -->
-    <rect x="65" y="45" width="20" height="16" rx="2" fill="none" stroke="#FF1493" stroke-width="0.8"/>
-    <text x="68" y="56" font-family="'Courier New', monospace" font-size="6" fill="#FF1493" opacity="0.8">$_</text>
-
-    <!-- Arrow to lock/privesc -->
-    <line x1="85" y1="53" x2="97" y2="53" stroke="#FF1493" stroke-width="0.5" stroke-opacity="0.5"/>
-    <polygon points="99,53 95,51 95,55" fill="#FF1493" opacity="0.5"/>
-
-    <!-- Root lock icon -->
-    <rect x="100" y="49" width="12" height="10" rx="1" fill="none" stroke="#E3B341" stroke-width="0.8"/>
-    <path d="M 103 49 L 103 45 Q 103 42 106 42 Q 109 42 109 45 L 109 49" fill="none" stroke="#E3B341" stroke-width="0.8"/>
-    <circle cx="106" cy="54" r="1.5" fill="#E3B341"/>
-
-    <!-- Arrow to C2 -->
-    <line x1="112" y1="53" x2="124" y2="53" stroke="#E3B341" stroke-width="0.5" stroke-opacity="0.5"/>
-    <polygon points="126,53 122,51 122,55" fill="#E3B341" opacity="0.5"/>
-
-    <!-- C2 beacon pulses -->
-    <circle cx="140" cy="53" r="4" fill="none" stroke="#FF6B6B" stroke-width="0.8"/>
-    <circle cx="140" cy="53" r="8" fill="none" stroke="#FF6B6B" stroke-width="0.5" stroke-opacity="0.4"/>
-    <circle cx="140" cy="53" r="12" fill="none" stroke="#FF6B6B" stroke-width="0.3" stroke-opacity="0.2"/>
-    <circle cx="140" cy="53" r="2" fill="#FF6B6B"/>
-
-    <!-- Labels under chain -->
-    <text x="39" y="74" font-family="'Courier New', monospace" font-size="5" fill="#A855F7" text-anchor="middle">recon</text>
-    <text x="75" y="74" font-family="'Courier New', monospace" font-size="5" fill="#FF1493" text-anchor="middle">LFI→SSH</text>
-    <text x="106" y="74" font-family="'Courier New', monospace" font-size="5" fill="#E3B341" text-anchor="middle">root</text>
-    <text x="140" y="74" font-family="'Courier New', monospace" font-size="5" fill="#FF6B6B" text-anchor="middle">C2</text>
+  <!-- center -->
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="middle">
+    <text x="400" y="78" font-size="34" font-weight="700" fill="#A855F7" letter-spacing="9" filter="url(#md-glow)">MERIDIAN</text>
+    <text x="400" y="104" font-size="12" fill="#c9d1d9" letter-spacing="2">Web App Intrusion &#183; Patient Portal &#183; Threat Hunt</text>
+    <text x="400" y="132" font-size="10" fill="#8b949e" letter-spacing="1">12 findings &#183; 12 KQL detections &#183; 8 telemetry gaps</text>
   </g>
 
-  <!-- Blocked indicator -->
-  <g opacity="0.2">
-    <line x1="30" y1="87" x2="155" y2="87" stroke="#A855F7" stroke-width="0.3"/>
-    <text x="92" y="96" font-family="'Courier New', monospace" font-size="5" fill="#A855F7" text-anchor="middle">73 BLOCKED</text>
+  <!-- right: kill chain -->
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" text-anchor="end" fill-opacity="0.95">
+    <text x="760" y="40" fill="#C084FC">nmap &#8594;</text>
+    <text x="760" y="56" fill="#C084FC">gobuster &#8594;</text>
+    <text x="760" y="72" fill="#FF1493">LFI &#8594;</text>
+    <text x="760" y="88" fill="#FF1493">svc_backup SSH &#8594;</text>
+    <text x="760" y="104" fill="#E3B341">rootbash SUID &#8594;</text>
+    <text x="760" y="120" fill="#E3B341">SUID backdoor</text>
+    <text x="760" y="166" font-size="10" fill="#A855F7" fill-opacity="0.9">100/100 &#183; 1st place</text>
   </g>
-
-  <!-- Project title -->
-  <text x="400" y="40" font-family="'Courier New', monospace" font-size="16" fill="#A855F7" text-anchor="middle" font-weight="bold" letter-spacing="3">MERIDIAN</text>
-
-  <!-- Subtitle -->
-  <text x="400" y="60" font-family="'Courier New', monospace" font-size="11" fill="#e6edf3" text-anchor="middle" opacity="0.7">Web App Intrusion  ·  Patient Portal  ·  Threat Hunt</text>
-
-  <!-- Stats -->
-  <text x="400" y="80" font-family="'Courier New', monospace" font-size="9" fill="#e6edf3" text-anchor="middle" opacity="0.4">12 findings  ·  11 KQL detections  ·  23-row kill chain  ·  73 C2 blocks</text>
-
-  <!-- Right side - kill chain steps -->
-  <g opacity="0.3">
-    <text x="650" y="30" font-family="'Courier New', monospace" font-size="7" fill="#A855F7">nmap →</text>
-    <text x="650" y="42" font-family="'Courier New', monospace" font-size="7" fill="#C084FC">gobuster →</text>
-    <text x="650" y="54" font-family="'Courier New', monospace" font-size="7" fill="#FF1493">LFI →</text>
-    <text x="650" y="66" font-family="'Courier New', monospace" font-size="7" fill="#E3B341">svc_backup →</text>
-    <text x="650" y="78" font-family="'Courier New', monospace" font-size="7" fill="#FF6B6B">rootbash →</text>
-    <text x="650" y="90" font-family="'Courier New', monospace" font-size="7" fill="#FF6B6B">C2 × 73</text>
-  </g>
-
-  <!-- Score badge -->
-  <text x="720" y="105" font-family="'Courier New', monospace" font-size="9" fill="#A855F7" opacity="0.2">100/100</text>
 </svg>
