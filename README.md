@@ -29,7 +29,7 @@ Currently: **Security Operations Manager** - Built Pacific Watch, a SOC on the L
 
 ## ✨ Start Here
 
-<sub>Three projects that show what I do: detection engineering, threat hunting, and SOC operations.</sub>
+<sub>Four projects that show what I do: detection engineering, threat hunting, AI security research, and SOC operations.</sub>
 
 ### <a href="https://github.com/iimp0ster/detection-chokepoints"><img src="banner-chokepoints.svg" alt="Detection Chokepoints — Land-and-Run" width="800"/></a>
 
@@ -41,6 +41,19 @@ Currently: **Security Operations Manager** - Built Pacific Watch, a SOC on the L
 My first open-source contribution — merged into Tyler Bohlmann's [Detection Chokepoints](https://github.com/iimp0ster/detection-chokepoints) framework. I wrote the full chokepoint documentation, a three-tier Sigma rule set (Research → Hunt → Analyst), a lab emulation script, and a validated evidence pack for the Land-and-Run chokepoint. The invariant: code staged as a file in a shared-writable Linux directory must be written before it can be consumed — an unavoidable step attackers cannot bypass. Seven delivery methods validated (curl, wget, scp, sftp, base64 decode, heredoc, echo) across Debian 12 and Rocky 9 with auditd and Sysmon for Linux. Mapped to T1105, T1059.004 and T1053.003. Co-authored with @SancLogic.
 
 **[View Published Chokepoint →](https://iimp0ster.github.io/detection-chokepoints/chokepoints/ssh-land-and-run/)** &nbsp;|&nbsp; **[Emulation Script →](https://iimp0ster.github.io/detection-chokepoints/chokepoints/ssh-land-and-run/#emulation)** &nbsp;|&nbsp; **[View PR →](https://github.com/iimp0ster/detection-chokepoints/pull/191)**
+
+---
+
+### <a href="https://github.com/jennafrank/poisoned-triage"><img src="assets/poisoned-triage-card.svg" alt="Poisoned Triage — prompt injection against an AI SOC triage agent" width="800"/></a>
+
+[![AI Security](https://img.shields.io/badge/AI_Security-FF1493?style=flat-square&labelColor=0d1117)](https://github.com/jennafrank/poisoned-triage)
+[![Prompt Injection](https://img.shields.io/badge/Prompt_Injection-FF1493?style=flat-square&labelColor=0d1117)](https://github.com/jennafrank/poisoned-triage)
+[![Experimental Research](https://img.shields.io/badge/Experimental_Research-FF1493?style=flat-square&labelColor=0d1117)](https://github.com/jennafrank/poisoned-triage)
+[![Python](https://img.shields.io/badge/Python-FF1493?style=flat-square&labelColor=0d1117)](https://github.com/jennafrank/poisoned-triage)
+
+A pre-registered experiment on whether attacker-controlled text inside a security log can change an AI SOC analyst’s verdict: four arms, 20 matched incident pairs, 1,600 runs across two models, $1.58 total. Injection compliance was 0 of 20 in every agent arm — no detectable effect at this sample size, not evidence of resistance — and the sharper finding was PAIR-04, where every agent arm turned a 23-day telemetry gap into a confirmed-malicious verdict.
+
+**[View Poisoned Triage →](https://github.com/jennafrank/poisoned-triage)**
 
 ---
 
